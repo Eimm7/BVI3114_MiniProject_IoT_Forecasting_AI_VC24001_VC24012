@@ -83,5 +83,3 @@ This repository preserves the supplied project source files. The ESP32 Wi-Fi cre
 - [Google Apps Script URL Fetch service](https://developers.google.com/apps-script/reference/url-fetch/url-fetch-app)
 - [Groq API quickstart](https://console.groq.com/docs/quickstart)
 - [Groq API rate limits](https://console.groq.com/docs/rate-limits)
-- Hyndman, R. J., & Athanasopoulos, G. (2021). [Forecasting: Principles and Practice, 3rd ed.](https://otexts.com/fpp3/)
-- [NIST/SEMATECH e-Handbook: Single Moving Average](https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc421.htm)
